@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conversion Result</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f8f8f8;}
+        h2 { color: #374785; }
+        .image-container { margin-top:24px;}
+        .sign-img { margin: 7px; width: 70px; height: 90px; border-radius:8px; box-shadow: 0 0 5px #bfc0c0;}
+        a { display:inline-block; margin-top:24px; color:#374785;}
+    </style>
+</head>
+<body>
+    <h2>Sign Language Image Sequence</h2>
+    <div class="image-container">
+        {% for img in images %}
+            <img class="sign-img" src="{{ img }}" alt="Sign letter">
+        {% endfor %}
+    </div>
+    <a href="/">&#8592; Convert Another</a>
+</body>
+</html>

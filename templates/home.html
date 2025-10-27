@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Speech/Sign Language Converter</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f8f8f8;}
+        h1 { color: #374785; }
+        form { background: #fff; padding: 18px; border-radius: 6px; box-shadow: 0 0 8px #bfc0c0;}
+        input[type=text], input[type=file] { padding:8px; margin:8px 0; border-radius:4px; border:1px solid #aaa;}
+        input[type=submit] { background:#374785; color: #fff; padding: 8px 18px; border:none; border-radius:4px; cursor:pointer;}
+    </style>
+</head>
+<body>
+    <h1>Speech/Sign Language Converter</h1>
+    <form action="/text" method="post">
+        <label for="inp">Type Text for Conversion:</label><br>
+        <input type="text" id="inp" name="inp" placeholder="Enter text here">
+        <br>
+        <input type="submit" value="Convert to Sign Images">
+    </form>
+    <br>
+    <form action="/gen" method="post" enctype="multipart/form-data">
+        <label for="audio_data">Upload WAV Audio File:</label><br>
+        <input type="file" id="audio_data" name="audio_data" accept=".wav">
+        <br>
+        <input type="submit" value="Convert Speech to Sign Images">
+    </form>
+</body>
+</html>
